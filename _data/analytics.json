@@ -1,27 +1,27 @@
 {
   "/Optimal-Transport/": {
     "link": "/Optimal-Transport/",
-    "count": 5575
+    "count": 5585
   },
   "/KAN/": {
     "link": "/KAN/",
-    "count": 4298
+    "count": 4306
   },
   "/SSM/": {
     "link": "/SSM/",
-    "count": 2784
+    "count": 2791
   },
   "/STGCN/": {
     "link": "/STGCN/",
-    "count": 1520
+    "count": 1523
   },
   "/Conformal-Prediction/": {
     "link": "/Conformal-Prediction/",
-    "count": 1254
+    "count": 1257
   },
   "/pymc/": {
     "link": "/pymc/",
-    "count": 987
+    "count": 988
   },
   "/Jupyter-convert/": {
     "link": "/Jupyter-convert/",
@@ -29,11 +29,11 @@
   },
   "/Universal-Approximation-Theorem/": {
     "link": "/Universal-Approximation-Theorem/",
-    "count": 664
+    "count": 666
   },
   "/KStest/": {
     "link": "/KStest/",
-    "count": 599
+    "count": 600
   },
   "/machine learning/Splines/": {
     "link": "/machine learning/Splines/",
@@ -49,7 +49,7 @@
   },
   "/NeuralODE/": {
     "link": "/NeuralODE/",
-    "count": 382
+    "count": 384
   },
   "/DPDL/": {
     "link": "/DPDL/",
@@ -73,7 +73,7 @@
   },
   "/RDP/": {
     "link": "/RDP/",
-    "count": 182
+    "count": 187
   },
   "/GP-and-DNN/": {
     "link": "/GP-and-DNN/",
@@ -97,7 +97,7 @@
   },
   "/Sensitivity-Analysis/": {
     "link": "/Sensitivity-Analysis/",
-    "count": 146
+    "count": 148
   },
   "/causal inference/Causal_Inference_(2)/": {
     "link": "/causal inference/Causal_Inference_(2)/",
@@ -105,27 +105,27 @@
   },
   "/etc/itreview2/": {
     "link": "/etc/itreview2/",
-    "count": 145
+    "count": 146
   },
   "/BN-and-MRF/": {
     "link": "/BN-and-MRF/",
+    "count": 138
+  },
+  "/SDE/": {
+    "link": "/SDE/",
     "count": 138
   },
   "/swiftui-calendar/": {
     "link": "/swiftui-calendar/",
     "count": 138
   },
-  "/SDE/": {
-    "link": "/SDE/",
-    "count": 136
+  "/HMM/": {
+    "link": "/HMM/",
+    "count": 135
   },
   "/Swift-study1/": {
     "link": "/Swift-study1/",
     "count": 135
-  },
-  "/HMM/": {
-    "link": "/HMM/",
-    "count": 134
   },
   "/SwiftUI-TabView/": {
     "link": "/SwiftUI-TabView/",
@@ -137,7 +137,7 @@
   },
   "/GDP/": {
     "link": "/GDP/",
-    "count": 111
+    "count": 112
   },
   "/알고리즘-깊이우선탐색(DFS)/": {
     "link": "/알고리즘-깊이우선탐색(DFS)/",
@@ -153,7 +153,7 @@
   },
   "/Markov-Random-Field/": {
     "link": "/Markov-Random-Field/",
-    "count": 100
+    "count": 101
   },
   "/GAN/": {
     "link": "/GAN/",
@@ -177,7 +177,7 @@
   },
   "/Monte-Carlo-Sampling/": {
     "link": "/Monte-Carlo-Sampling/",
-    "count": 91
+    "count": 92
   },
   "/Coxprocess/": {
     "link": "/Coxprocess/",
@@ -203,13 +203,13 @@
     "link": "/DPVI/",
     "count": 74
   },
+  "/LPP/": {
+    "link": "/LPP/",
+    "count": 74
+  },
   "/linear model/Partial_Regression/": {
     "link": "/linear model/Partial_Regression/",
     "count": 74
-  },
-  "/LPP/": {
-    "link": "/LPP/",
-    "count": 73
   },
   "/deep learning/Optimization/": {
     "link": "/deep learning/Optimization/",
@@ -259,16 +259,16 @@
     "link": "/Normalizing-Flow/",
     "count": 51
   },
-  "/CovModels/": {
-    "link": "/CovModels/",
-    "count": 49
-  },
   "/bayesian/BDA_(1)/": {
     "link": "/bayesian/BDA_(1)/",
-    "count": 49
+    "count": 51
   },
   "/llm-meets-statistics-sconu-conformal-uncertainty/": {
     "link": "/llm-meets-statistics-sconu-conformal-uncertainty/",
+    "count": 51
+  },
+  "/CovModels/": {
+    "link": "/CovModels/",
     "count": 49
   },
   "/Spatial-Causal-Inference-3/": {
@@ -279,9 +279,13 @@
     "link": "/Wasserstein-GAN/",
     "count": 47
   },
+  "/llm-meets-statistics-tsfm-conformal-prediction/": {
+    "link": "/llm-meets-statistics-tsfm-conformal-prediction/",
+    "count": 47
+  },
   "/mathematics/gms_1/": {
     "link": "/mathematics/gms_1/",
-    "count": 46
+    "count": 47
   },
   "/Uikit-Combine/": {
     "link": "/Uikit-Combine/",
@@ -299,10 +303,6 @@
     "link": "/deep learning/LSTM-FCN/",
     "count": 42
   },
-  "/llm-meets-statistics-tsfm-conformal-prediction/": {
-    "link": "/llm-meets-statistics-tsfm-conformal-prediction/",
-    "count": 42
-  },
   "/machine learning/kernel1/": {
     "link": "/machine learning/kernel1/",
     "count": 42
@@ -310,6 +310,10 @@
   "/Randomized-Experiment/": {
     "link": "/Randomized-Experiment/",
     "count": 41
+  },
+  "/llm-meets-statistics-sober-look-llm-bayesopt/": {
+    "link": "/llm-meets-statistics-sober-look-llm-bayesopt/",
+    "count": 39
   },
   "/machine learning/Gaussian_Process_Regression/": {
     "link": "/machine learning/Gaussian_Process_Regression/",
@@ -323,10 +327,6 @@
     "link": "/linear model/Generalized_Linear_Model/",
     "count": 38
   },
-  "/llm-meets-statistics-sober-look-llm-bayesopt/": {
-    "link": "/llm-meets-statistics-sober-look-llm-bayesopt/",
-    "count": 38
-  },
   "/machine learning/Gaussian_Process_Classification/": {
     "link": "/machine learning/Gaussian_Process_Classification/",
     "count": 38
@@ -335,16 +335,16 @@
     "link": "/Spatial-Stat-1/",
     "count": 37
   },
+  "/mathematics/Absolute_Continuity/": {
+    "link": "/mathematics/Absolute_Continuity/",
+    "count": 37
+  },
   "/probability theory/Conditional_Expectations/": {
     "link": "/probability theory/Conditional_Expectations/",
     "count": 37
   },
   "/Spatial-Causal-Inference-2/": {
     "link": "/Spatial-Causal-Inference-2/",
-    "count": 36
-  },
-  "/mathematics/Absolute_Continuity/": {
-    "link": "/mathematics/Absolute_Continuity/",
     "count": 36
   },
   "/Firebase-Cloud-Function/": {
@@ -359,6 +359,10 @@
     "link": "/mathematics/실해석학10/",
     "count": 35
   },
+  "/optimal-transport/": {
+    "link": "/optimal-transport/",
+    "count": 35
+  },
   "/machine learning/kernel2/": {
     "link": "/machine learning/kernel2/",
     "count": 34
@@ -371,12 +375,12 @@
     "link": "/Spectral-Analysis-1/",
     "count": 33
   },
-  "/optimal-transport/": {
-    "link": "/optimal-transport/",
-    "count": 32
-  },
   "/llm-meets-statistics-alt-test-llm-judge/": {
     "link": "/llm-meets-statistics-alt-test-llm-judge/",
+    "count": 33
+  },
+  "/VDR/": {
+    "link": "/VDR/",
     "count": 31
   },
   "/Jekyll-Tag-기능-추가하기/": {
@@ -385,10 +389,6 @@
   },
   "/VAE/": {
     "link": "/VAE/",
-    "count": 30
-  },
-  "/VDR/": {
-    "link": "/VDR/",
     "count": 30
   },
   "/deep learning/Regularization_on_DL/": {
@@ -415,6 +415,14 @@
     "link": "/causal inference/Causal_Inference_(5)/",
     "count": 27
   },
+  "/conformal-prediction/": {
+    "link": "/conformal-prediction/",
+    "count": 27
+  },
+  "/kan-670884/": {
+    "link": "/kan-670884/",
+    "count": 27
+  },
   "/mathematics/실해석학5/": {
     "link": "/mathematics/실해석학5/",
     "count": 27
@@ -423,12 +431,12 @@
     "link": "/model-assessment/",
     "count": 27
   },
+  "/tags/Mathematics/": {
+    "link": "/tags/Mathematics/",
+    "count": 27
+  },
   "/bayesian/BDA_(2)/": {
     "link": "/bayesian/BDA_(2)/",
-    "count": 26
-  },
-  "/kan-670884/": {
-    "link": "/kan-670884/",
     "count": 26
   },
   "/linear model/linearreg1/": {
@@ -445,10 +453,6 @@
   },
   "/recommender system/Collaborative-Filtering/": {
     "link": "/recommender system/Collaborative-Filtering/",
-    "count": 26
-  },
-  "/tags/Mathematics/": {
-    "link": "/tags/Mathematics/",
     "count": 26
   },
   "/Bayesian-Causal-Inference/": {
@@ -491,12 +495,12 @@
     "link": "/spatial-causal-inference-2/",
     "count": 24
   },
+  "/spectral-analysis-1/": {
+    "link": "/spectral-analysis-1/",
+    "count": 24
+  },
   "/ai-9b0cdf/": {
     "link": "/ai-9b0cdf/",
-    "count": 23
-  },
-  "/conformal-prediction/": {
-    "link": "/conformal-prediction/",
     "count": 23
   },
   "/project/공모전_후기/": {
@@ -535,8 +539,8 @@
     "link": "/project/따릉이_shrinkage/",
     "count": 21
   },
-  "/spectral-analysis-1/": {
-    "link": "/spectral-analysis-1/",
+  "/rdp-32fc11/": {
+    "link": "/rdp-32fc11/",
     "count": 21
   },
   "/AI-관련-개념정리/": {
@@ -631,10 +635,6 @@
     "link": "/causal inference/Probabilistic_Graphical_Models/",
     "count": 16
   },
-  "/rdp-32fc11/": {
-    "link": "/rdp-32fc11/",
-    "count": 16
-  },
   "/tags/Machine Learning": {
     "link": "/tags/Machine Learning",
     "count": 16
@@ -675,8 +675,16 @@
     "link": "/Differentially-Private-Grids-for-Geospatial-Data/",
     "count": 14
   },
+  "/differentially-private-grids-for-geospatial-data/": {
+    "link": "/differentially-private-grids-for-geospatial-data/",
+    "count": 14
+  },
   "/generalized-linear-model/": {
     "link": "/generalized-linear-model/",
+    "count": 14
+  },
+  "/neuralode/": {
+    "link": "/neuralode/",
     "count": 14
   },
   "/Disease-mapping/": {
@@ -703,6 +711,10 @@
     "link": "/machine learning/Self-Organizing_Map/",
     "count": 13
   },
+  "/regularization-on-dl/": {
+    "link": "/regularization-on-dl/",
+    "count": 13
+  },
   "/ssm-6363bf/": {
     "link": "/ssm-6363bf/",
     "count": 13
@@ -727,10 +739,6 @@
     "link": "/mathematics/realanalysis_BCP/",
     "count": 12
   },
-  "/neuralode/": {
-    "link": "/neuralode/",
-    "count": 12
-  },
   "/probabilistic-graphical-models/": {
     "link": "/probabilistic-graphical-models/",
     "count": 12
@@ -751,6 +759,10 @@
     "link": "/Spectral-Analysis-2/",
     "count": 11
   },
+  "/causal-inference-2/": {
+    "link": "/causal-inference-2/",
+    "count": 11
+  },
   "/causal-inference-5/": {
     "link": "/causal-inference-5/",
     "count": 11
@@ -763,12 +775,24 @@
     "link": "/deep learning/0709_KISS_Summer_school_DL_Lecture",
     "count": 11
   },
+  "/events-and-distribution/": {
+    "link": "/events-and-distribution/",
+    "count": 11
+  },
+  "/expectation-propagation/": {
+    "link": "/expectation-propagation/",
+    "count": 11
+  },
   "/gaussian-process-classification/": {
     "link": "/gaussian-process-classification/",
     "count": 11
   },
   "/gradient-boosting/": {
     "link": "/gradient-boosting/",
+    "count": 11
+  },
+  "/hmm-bd9bad/": {
+    "link": "/hmm-bd9bad/",
     "count": 11
   },
   "/linear model/linearreg2/": {
@@ -807,8 +831,8 @@
     "link": "/randomized-experiment/",
     "count": 11
   },
-  "/regularization-on-dl/": {
-    "link": "/regularization-on-dl/",
+  "/self-organizing-map/": {
+    "link": "/self-organizing-map/",
     "count": 11
   },
   "/tags/Deep Learning/": {
@@ -839,28 +863,28 @@
     "link": "/causal-inference-1/",
     "count": 10
   },
-  "/causal-inference-2/": {
-    "link": "/causal-inference-2/",
-    "count": 10
-  },
   "/causal-inference-4/": {
     "link": "/causal-inference-4/",
     "count": 10
   },
-  "/differentially-private-grids-for-geospatial-data/": {
-    "link": "/differentially-private-grids-for-geospatial-data/",
-    "count": 10
-  },
-  "/events-and-distribution/": {
-    "link": "/events-and-distribution/",
+  "/disease-mapping/": {
+    "link": "/disease-mapping/",
     "count": 10
   },
   "/gan-6e2708/": {
     "link": "/gan-6e2708/",
     "count": 10
   },
+  "/gp-and-dnn/": {
+    "link": "/gp-and-dnn/",
+    "count": 10
+  },
   "/kernel2/": {
     "link": "/kernel2/",
+    "count": 10
+  },
+  "/kstest/": {
+    "link": "/kstest/",
     "count": 10
   },
   "/lda2-ea7ca2/": {
@@ -903,8 +927,8 @@
     "link": "/probability theory/prob_1/",
     "count": 10
   },
-  "/self-organizing-map/": {
-    "link": "/self-organizing-map/",
+  "/spectral-density/": {
+    "link": "/spectral-density/",
     "count": 10
   },
   "/splines/": {
@@ -919,6 +943,14 @@
     "link": "/stgcn-0c2699/",
     "count": 10
   },
+  "/sufficiency/": {
+    "link": "/sufficiency/",
+    "count": 10
+  },
+  "/support-vector-machine/": {
+    "link": "/support-vector-machine/",
+    "count": 10
+  },
   "/bootstrap/": {
     "link": "/bootstrap/",
     "count": 9
@@ -931,10 +963,6 @@
     "link": "/differential-privacy/",
     "count": 9
   },
-  "/disease-mapping/": {
-    "link": "/disease-mapping/",
-    "count": 9
-  },
   "/dpdl-5d0536/": {
     "link": "/dpdl-5d0536/",
     "count": 9
@@ -943,24 +971,12 @@
     "link": "/expansion1/",
     "count": 9
   },
-  "/expectation-propagation/": {
-    "link": "/expectation-propagation/",
-    "count": 9
-  },
   "/gaussian-process-regression/": {
     "link": "/gaussian-process-regression/",
     "count": 9
   },
   "/gms-1-1ce06d/": {
     "link": "/gms-1-1ce06d/",
-    "count": 9
-  },
-  "/gp-and-dnn/": {
-    "link": "/gp-and-dnn/",
-    "count": 9
-  },
-  "/hmm-bd9bad/": {
-    "link": "/hmm-bd9bad/",
     "count": 9
   },
   "/kernel3/": {
@@ -991,6 +1007,10 @@
     "link": "/mm-algorithm/",
     "count": 9
   },
+  "/normalizing-flow/": {
+    "link": "/normalizing-flow/",
+    "count": 9
+  },
   "/page3/": {
     "link": "/page3/",
     "count": 9
@@ -1007,8 +1027,8 @@
     "link": "/recommeder-systems/",
     "count": 9
   },
-  "/spectral-density/": {
-    "link": "/spectral-density/",
+  "/spatial-stat-1/": {
+    "link": "/spatial-stat-1/",
     "count": 9
   },
   "/state-space-model/": {
@@ -1017,10 +1037,6 @@
   },
   "/stationarity/": {
     "link": "/stationarity/",
-    "count": 9
-  },
-  "/support-vector-machine/": {
-    "link": "/support-vector-machine/",
     "count": 9
   },
   "/tags/Causal Inference/": {
@@ -1063,8 +1079,16 @@
     "link": "/backpropagation/",
     "count": 8
   },
+  "/bda-1-4cee1a/": {
+    "link": "/bda-1-4cee1a/",
+    "count": 8
+  },
   "/causal-inference-6/": {
     "link": "/causal-inference-6/",
+    "count": 8
+  },
+  "/confounder-adjustment/": {
+    "link": "/confounder-adjustment/",
     "count": 8
   },
   "/dag-gnn/": {
@@ -1083,12 +1107,12 @@
     "link": "/kernel1/",
     "count": 8
   },
-  "/kstest/": {
-    "link": "/kstest/",
+  "/mathematics/실해석학11/": {
+    "link": "/mathematics/실해석학11/",
     "count": 8
   },
-  "/normalizing-flow/": {
-    "link": "/normalizing-flow/",
+  "/monte-carlo-sampling/": {
+    "link": "/monte-carlo-sampling/",
     "count": 8
   },
   "/page11/": {
@@ -1111,8 +1135,8 @@
     "link": "/spatial-causal-inference-1/",
     "count": 8
   },
-  "/spatial-stat-1/": {
-    "link": "/spatial-stat-1/",
+  "/spatial-stat-3/": {
+    "link": "/spatial-stat-3/",
     "count": 8
   },
   "/tags/Real Analysis": {
@@ -1135,12 +1159,8 @@
     "link": "/9-fc1195/",
     "count": 7
   },
-  "/bda-1-4cee1a/": {
-    "link": "/bda-1-4cee1a/",
-    "count": 7
-  },
-  "/confounder-adjustment/": {
-    "link": "/confounder-adjustment/",
+  "/bda-2-7cce04/": {
+    "link": "/bda-2-7cce04/",
     "count": 7
   },
   "/cross-validation/": {
@@ -1191,16 +1211,8 @@
     "link": "/machine learning/Bootstrap/",
     "count": 7
   },
-  "/mathematics/실해석학11/": {
-    "link": "/mathematics/실해석학11/",
-    "count": 7
-  },
   "/monotone-class-argument/": {
     "link": "/monotone-class-argument/",
-    "count": 7
-  },
-  "/monte-carlo-sampling/": {
-    "link": "/monte-carlo-sampling/",
     "count": 7
   },
   "/partial-regression/": {
@@ -1241,6 +1253,10 @@
   },
   "/spectral-analysis-5/": {
     "link": "/spectral-analysis-5/",
+    "count": 7
+  },
+  "/tags/Bayesian/": {
+    "link": "/tags/Bayesian/",
     "count": 7
   },
   "/time series/MA_models/": {
@@ -1295,10 +1311,6 @@
     "link": "/absolute-continuity/",
     "count": 6
   },
-  "/bda-2-7cce04/": {
-    "link": "/bda-2-7cce04/",
-    "count": 6
-  },
   "/conditional-expectations/": {
     "link": "/conditional-expectations/",
     "count": 6
@@ -1315,12 +1327,20 @@
     "link": "/dpgan-e3fba0/",
     "count": 6
   },
+  "/dpvi-322338/": {
+    "link": "/dpvi-322338/",
+    "count": 6
+  },
   "/finetuning/": {
     "link": "/finetuning/",
     "count": 6
   },
   "/geostatistical-methods/": {
     "link": "/geostatistical-methods/",
+    "count": 6
+  },
+  "/logistic/": {
+    "link": "/logistic/",
     "count": 6
   },
   "/lpp-18317e/": {
@@ -1347,20 +1367,12 @@
     "link": "/pymc-25bf7c/",
     "count": 6
   },
-  "/spatial-stat-3/": {
-    "link": "/spatial-stat-3/",
-    "count": 6
-  },
   "/support-vector-regression/": {
     "link": "/support-vector-regression/",
     "count": 6
   },
   "/svm-ebbf44/": {
     "link": "/svm-ebbf44/",
-    "count": 6
-  },
-  "/tags/Bayesian/": {
-    "link": "/tags/Bayesian/",
     "count": 6
   },
   "/tags/Causal Inference": {
@@ -1423,10 +1435,6 @@
     "link": "/covmodels/",
     "count": 5
   },
-  "/dpvi-322338/": {
-    "link": "/dpvi-322338/",
-    "count": 5
-  },
   "/dsroadmap": {
     "link": "/dsroadmap",
     "count": 5
@@ -1441,10 +1449,6 @@
   },
   "/jekyll-tag/": {
     "link": "/jekyll-tag/",
-    "count": 5
-  },
-  "/logistic/": {
-    "link": "/logistic/",
     "count": 5
   },
   "/machine learning/Gaussian_Process_Classification": {
@@ -1487,12 +1491,16 @@
     "link": "/spectral-analysis-3/",
     "count": 5
   },
-  "/sufficiency/": {
-    "link": "/sufficiency/",
+  "/spectral-analysis-4/": {
+    "link": "/spectral-analysis-4/",
     "count": 5
   },
   "/tags/Spatial Statistics": {
     "link": "/tags/Spatial Statistics",
+    "count": 5
+  },
+  "/tree-0bd727/": {
+    "link": "/tree-0bd727/",
     "count": 5
   },
   "/프로그래머스-169198/": {
@@ -1681,14 +1689,6 @@
   },
   "/sensitivity-analysis/": {
     "link": "/sensitivity-analysis/",
-    "count": 4
-  },
-  "/spectral-analysis-4/": {
-    "link": "/spectral-analysis-4/",
-    "count": 4
-  },
-  "/tree-0bd727/": {
-    "link": "/tree-0bd727/",
     "count": 4
   },
   "/tree-7b1112/": {
