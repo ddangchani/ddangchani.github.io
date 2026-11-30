@@ -1,23 +1,23 @@
 {
   "/Optimal-Transport/": {
     "link": "/Optimal-Transport/",
-    "count": 5647
+    "count": 5658
   },
   "/KAN/": {
     "link": "/KAN/",
-    "count": 4339
+    "count": 4348
   },
   "/SSM/": {
     "link": "/SSM/",
-    "count": 2812
+    "count": 2820
   },
   "/STGCN/": {
     "link": "/STGCN/",
-    "count": 1533
+    "count": 1537
   },
   "/Conformal-Prediction/": {
     "link": "/Conformal-Prediction/",
-    "count": 1264
+    "count": 1267
   },
   "/pymc/": {
     "link": "/pymc/",
@@ -33,11 +33,11 @@
   },
   "/KStest/": {
     "link": "/KStest/",
-    "count": 600
+    "count": 601
   },
   "/BayesOpt/": {
     "link": "/BayesOpt/",
-    "count": 476
+    "count": 477
   },
   "/machine learning/Splines/": {
     "link": "/machine learning/Splines/",
@@ -53,7 +53,7 @@
   },
   "/DPDL/": {
     "link": "/DPDL/",
-    "count": 354
+    "count": 355
   },
   "/최단경로알고리즘/": {
     "link": "/최단경로알고리즘/",
@@ -65,7 +65,7 @@
   },
   "/Diffusion/": {
     "link": "/Diffusion/",
-    "count": 214
+    "count": 215
   },
   "/baekjoonhub/": {
     "link": "/baekjoonhub/",
@@ -77,11 +77,15 @@
   },
   "/GP-and-DNN/": {
     "link": "/GP-and-DNN/",
-    "count": 171
+    "count": 172
   },
   "/EDA-point-process/": {
     "link": "/EDA-point-process/",
     "count": 165
+  },
+  "/Sensitivity-Analysis/": {
+    "link": "/Sensitivity-Analysis/",
+    "count": 154
   },
   "/mathematics/realanalysis_Topological_spaces(3)/": {
     "link": "/mathematics/realanalysis_Topological_spaces(3)/",
@@ -91,16 +95,12 @@
     "link": "/statistics/MCMC/",
     "count": 153
   },
-  "/Sensitivity-Analysis/": {
-    "link": "/Sensitivity-Analysis/",
+  "/etc/itreview2/": {
+    "link": "/etc/itreview2/",
     "count": 152
   },
   "/FineTuning/": {
     "link": "/FineTuning/",
-    "count": 150
-  },
-  "/etc/itreview2/": {
-    "link": "/etc/itreview2/",
     "count": 150
   },
   "/causal inference/Causal_Inference_(2)/": {
@@ -117,7 +117,7 @@
   },
   "/SDE/": {
     "link": "/SDE/",
-    "count": 138
+    "count": 139
   },
   "/swiftui-calendar/": {
     "link": "/swiftui-calendar/",
@@ -137,7 +137,7 @@
   },
   "/GDP/": {
     "link": "/GDP/",
-    "count": 112
+    "count": 113
   },
   "/알고리즘-깊이우선탐색(DFS)/": {
     "link": "/알고리즘-깊이우선탐색(DFS)/",
@@ -157,11 +157,11 @@
   },
   "/Transformer/": {
     "link": "/Transformer/",
-    "count": 100
+    "count": 101
   },
   "/Variational-Inference/": {
     "link": "/Variational-Inference/",
-    "count": 100
+    "count": 101
   },
   "/Differential-Privacy/": {
     "link": "/Differential-Privacy/",
@@ -177,7 +177,7 @@
   },
   "/Monte-Carlo-Sampling/": {
     "link": "/Monte-Carlo-Sampling/",
-    "count": 92
+    "count": 93
   },
   "/Coxprocess/": {
     "link": "/Coxprocess/",
@@ -215,16 +215,20 @@
     "link": "/linear model/Partial_Regression/",
     "count": 74
   },
+  "/mathematics/realanalysis_Topological_spaces(1)/": {
+    "link": "/mathematics/realanalysis_Topological_spaces(1)/",
+    "count": 74
+  },
   "/deep learning/Optimization/": {
     "link": "/deep learning/Optimization/",
     "count": 73
   },
-  "/mathematics/realanalysis_Topological_spaces(1)/": {
-    "link": "/mathematics/realanalysis_Topological_spaces(1)/",
-    "count": 73
-  },
   "/llm-meets-statistics-tsfm-conformal-prediction/": {
     "link": "/llm-meets-statistics-tsfm-conformal-prediction/",
+    "count": 73
+  },
+  "/Spatial-Causal-Inference-1/": {
+    "link": "/Spatial-Causal-Inference-1/",
     "count": 69
   },
   "/machine learning/kernelpca/": {
@@ -235,17 +239,13 @@
     "link": "/statistics/MM_algorithm/",
     "count": 69
   },
-  "/Spatial-Causal-Inference-1/": {
-    "link": "/Spatial-Causal-Inference-1/",
+  "/llm-meets-statistics-sconu-conformal-uncertainty/": {
+    "link": "/llm-meets-statistics-sconu-conformal-uncertainty/",
     "count": 68
   },
   "/mathematics/실해석학12/": {
     "link": "/mathematics/실해석학12/",
     "count": 62
-  },
-  "/llm-meets-statistics-sconu-conformal-uncertainty/": {
-    "link": "/llm-meets-statistics-sconu-conformal-uncertainty/",
-    "count": 61
   },
   "/ATE-estimation/": {
     "link": "/ATE-estimation/",
@@ -303,6 +303,10 @@
     "link": "/deep learning/LSTM-FCN/",
     "count": 42
   },
+  "/llm-meets-statistics-sober-look-llm-bayesopt/": {
+    "link": "/llm-meets-statistics-sober-look-llm-bayesopt/",
+    "count": 42
+  },
   "/machine learning/kernel1/": {
     "link": "/machine learning/kernel1/",
     "count": 42
@@ -315,16 +319,16 @@
     "link": "/Spatial-Stat-1/",
     "count": 41
   },
-  "/llm-meets-statistics-sober-look-llm-bayesopt/": {
-    "link": "/llm-meets-statistics-sober-look-llm-bayesopt/",
-    "count": 40
-  },
   "/llm-meets-statistics-alt-test-llm-judge/": {
     "link": "/llm-meets-statistics-alt-test-llm-judge/",
-    "count": 39
+    "count": 40
   },
   "/machine learning/Gaussian_Process_Regression/": {
     "link": "/machine learning/Gaussian_Process_Regression/",
+    "count": 39
+  },
+  "/mathematics/Absolute_Continuity/": {
+    "link": "/mathematics/Absolute_Continuity/",
     "count": 39
   },
   "/mathematics/실해석학9/": {
@@ -343,8 +347,8 @@
     "link": "/machine learning/Gaussian_Process_Classification/",
     "count": 38
   },
-  "/mathematics/Absolute_Continuity/": {
-    "link": "/mathematics/Absolute_Continuity/",
+  "/kan-670884/": {
+    "link": "/kan-670884/",
     "count": 37
   },
   "/probability theory/Conditional_Expectations/": {
@@ -359,12 +363,12 @@
     "link": "/Spatial-Hierarchical-Model/",
     "count": 36
   },
-  "/kan-670884/": {
-    "link": "/kan-670884/",
-    "count": 36
-  },
   "/Firebase-Cloud-Function/": {
     "link": "/Firebase-Cloud-Function/",
+    "count": 35
+  },
+  "/machine learning/kernel2/": {
+    "link": "/machine learning/kernel2/",
     "count": 35
   },
   "/machine learning/tSNE/": {
@@ -374,10 +378,6 @@
   "/mathematics/실해석학10/": {
     "link": "/mathematics/실해석학10/",
     "count": 35
-  },
-  "/machine learning/kernel2/": {
-    "link": "/machine learning/kernel2/",
-    "count": 34
   },
   "/Spectral-Analysis-1/": {
     "link": "/Spectral-Analysis-1/",
@@ -395,6 +395,10 @@
     "link": "/deep learning/Regularization_on_DL/",
     "count": 31
   },
+  "/rdp-32fc11/": {
+    "link": "/rdp-32fc11/",
+    "count": 31
+  },
   "/Jekyll-Tag-기능-추가하기/": {
     "link": "/Jekyll-Tag-기능-추가하기/",
     "count": 30
@@ -407,12 +411,12 @@
     "link": "/model-assessment/",
     "count": 30
   },
-  "/rdp-32fc11/": {
-    "link": "/rdp-32fc11/",
-    "count": 30
-  },
   "/Average-Treatment-Effect/": {
     "link": "/Average-Treatment-Effect/",
+    "count": 29
+  },
+  "/tags/Mathematics/": {
+    "link": "/tags/Mathematics/",
     "count": 29
   },
   "/프로그래머스-181187/": {
@@ -423,12 +427,16 @@
     "link": "/DP-for-Functions/",
     "count": 28
   },
-  "/statistics/Spatial-Stat-3/": {
-    "link": "/statistics/Spatial-Stat-3/",
+  "/Privately-Learning-MRF/": {
+    "link": "/Privately-Learning-MRF/",
     "count": 28
   },
-  "/tags/Mathematics/": {
-    "link": "/tags/Mathematics/",
+  "/spectral-analysis-1/": {
+    "link": "/spectral-analysis-1/",
+    "count": 28
+  },
+  "/statistics/Spatial-Stat-3/": {
+    "link": "/statistics/Spatial-Stat-3/",
     "count": 28
   },
   "/causal inference/Causal_Inference_(4)/": {
@@ -442,14 +450,6 @@
   "/mathematics/실해석학5/": {
     "link": "/mathematics/실해석학5/",
     "count": 27
-  },
-  "/spectral-analysis-1/": {
-    "link": "/spectral-analysis-1/",
-    "count": 27
-  },
-  "/Privately-Learning-MRF/": {
-    "link": "/Privately-Learning-MRF/",
-    "count": 26
   },
   "/bayesian/BDA_(2)/": {
     "link": "/bayesian/BDA_(2)/",
@@ -575,20 +575,24 @@
     "link": "/mathematics/실해석학4/",
     "count": 20
   },
-  "/machine learning/Support_Vector_Machine/": {
-    "link": "/machine learning/Support_Vector_Machine/",
-    "count": 19
-  },
   "/tags/Real Analysis/": {
     "link": "/tags/Real Analysis/",
-    "count": 19
+    "count": 20
   },
   "/tags/Spatial Statistics/": {
     "link": "/tags/Spatial Statistics/",
-    "count": 19
+    "count": 20
   },
   "/tags/Statistics/": {
     "link": "/tags/Statistics/",
+    "count": 20
+  },
+  "/machine learning/RandomForest/": {
+    "link": "/machine learning/RandomForest/",
+    "count": 19
+  },
+  "/machine learning/Support_Vector_Machine/": {
+    "link": "/machine learning/Support_Vector_Machine/",
     "count": 19
   },
   "/Confounder-Adjustment/": {
@@ -601,10 +605,6 @@
   },
   "/etc/신년계획/": {
     "link": "/etc/신년계획/",
-    "count": 18
-  },
-  "/machine learning/RandomForest/": {
-    "link": "/machine learning/RandomForest/",
     "count": 18
   },
   "/machine learning/boosting/": {
@@ -639,6 +639,10 @@
     "link": "/sufficiency/",
     "count": 17
   },
+  "/tags/Machine Learning/": {
+    "link": "/tags/Machine Learning/",
+    "count": 17
+  },
   "/Optimal-Transport/[https://pythonot.github.io/]": {
     "link": "/Optimal-Transport/[https://pythonot.github.io/]",
     "count": 16
@@ -651,6 +655,14 @@
     "link": "/gaussian-process/",
     "count": 16
   },
+  "/generalized-linear-model/": {
+    "link": "/generalized-linear-model/",
+    "count": 16
+  },
+  "/monte-carlo-sampling/": {
+    "link": "/monte-carlo-sampling/",
+    "count": 16
+  },
   "/privately-learning-mrf/": {
     "link": "/privately-learning-mrf/",
     "count": 16
@@ -658,14 +670,6 @@
   "/tags/Machine Learning": {
     "link": "/tags/Machine Learning",
     "count": 16
-  },
-  "/tags/Machine Learning/": {
-    "link": "/tags/Machine Learning/",
-    "count": 16
-  },
-  "/generalized-linear-model/": {
-    "link": "/generalized-linear-model/",
-    "count": 15
   },
   "/gitBlog/": {
     "link": "/gitBlog/",
@@ -677,10 +681,6 @@
   },
   "/machine learning/Mixture_Model/": {
     "link": "/machine learning/Mixture_Model/",
-    "count": 15
-  },
-  "/monte-carlo-sampling/": {
-    "link": "/monte-carlo-sampling/",
     "count": 15
   },
   "/spatial-causal-inference-3/": {
@@ -703,8 +703,16 @@
     "link": "/Differentially-Private-Grids-for-Geospatial-Data/",
     "count": 14
   },
+  "/gradient-boosting/": {
+    "link": "/gradient-boosting/",
+    "count": 14
+  },
   "/neuralode/": {
     "link": "/neuralode/",
+    "count": 14
+  },
+  "/stgcn-0c2699/": {
+    "link": "/stgcn-0c2699/",
     "count": 14
   },
   "/Disease-mapping/": {
@@ -719,6 +727,10 @@
     "link": "/SwiftUI-프로젝트에서-UserDBRepository-,-UserService-,-ViewModel-계층의-역할과-사용법/",
     "count": 13
   },
+  "/collaborative-filtering/": {
+    "link": "/collaborative-filtering/",
+    "count": 13
+  },
   "/deep%20learning/AlexNet/": {
     "link": "/deep%20learning/AlexNet/",
     "count": 13
@@ -727,12 +739,16 @@
     "link": "/events-and-distribution/",
     "count": 13
   },
-  "/gradient-boosting/": {
-    "link": "/gradient-boosting/",
+  "/gaussian-process-classification/": {
+    "link": "/gaussian-process-classification/",
     "count": 13
   },
   "/machine learning/Self-Organizing_Map/": {
     "link": "/machine learning/Self-Organizing_Map/",
+    "count": 13
+  },
+  "/machine learning/kernel3/": {
+    "link": "/machine learning/kernel3/",
     "count": 13
   },
   "/mathematics/realanalysis_BCP/": {
@@ -775,12 +791,8 @@
     "link": "/causal-inference-5/",
     "count": 12
   },
-  "/collaborative-filtering/": {
-    "link": "/collaborative-filtering/",
-    "count": 12
-  },
-  "/gaussian-process-classification/": {
-    "link": "/gaussian-process-classification/",
+  "/cnn-89be69/": {
+    "link": "/cnn-89be69/",
     "count": 12
   },
   "/kstest/": {
@@ -793,10 +805,6 @@
   },
   "/linear model/logistic/": {
     "link": "/linear model/logistic/",
-    "count": 12
-  },
-  "/machine learning/kernel3/": {
-    "link": "/machine learning/kernel3/",
     "count": 12
   },
   "/mixture-model/": {
@@ -815,8 +823,8 @@
     "link": "/search/",
     "count": 12
   },
-  "/stgcn-0c2699/": {
-    "link": "/stgcn-0c2699/",
+  "/tags/Deep Learning/": {
+    "link": "/tags/Deep Learning/",
     "count": 12
   },
   "/time series/Stationarity/": {
@@ -841,10 +849,6 @@
   },
   "/causal-inference-4/": {
     "link": "/causal-inference-4/",
-    "count": 11
-  },
-  "/cnn-89be69/": {
-    "link": "/cnn-89be69/",
     "count": 11
   },
   "/deep learning/0709_KISS_Summer_school_DL_Lecture": {
@@ -923,12 +927,12 @@
     "link": "/self-organizing-map/",
     "count": 11
   },
-  "/stationarity/": {
-    "link": "/stationarity/",
+  "/state-space-model/": {
+    "link": "/state-space-model/",
     "count": 11
   },
-  "/tags/Deep Learning/": {
-    "link": "/tags/Deep Learning/",
+  "/stationarity/": {
+    "link": "/stationarity/",
     "count": 11
   },
   "/2-86a17f/": {
@@ -941,6 +945,10 @@
   },
   "/bayesopt/": {
     "link": "/bayesopt/",
+    "count": 10
+  },
+  "/bootstrap/": {
+    "link": "/bootstrap/",
     "count": 10
   },
   "/dpdl-5d0536/": {
@@ -957,6 +965,10 @@
   },
   "/fit-without-fear/": {
     "link": "/fit-without-fear/",
+    "count": 10
+  },
+  "/kernelpca/": {
+    "link": "/kernelpca/",
     "count": 10
   },
   "/lebesgue-integration-with-general-measure/": {
@@ -983,16 +995,20 @@
     "link": "/mathematics/실해석학14/",
     "count": 10
   },
+  "/mm-algorithm/": {
+    "link": "/mm-algorithm/",
+    "count": 10
+  },
   "/normalizing-flow/": {
     "link": "/normalizing-flow/",
     "count": 10
   },
-  "/spectral-density/": {
-    "link": "/spectral-density/",
+  "/realanalysis-metricspaces/": {
+    "link": "/realanalysis-metricspaces/",
     "count": 10
   },
-  "/state-space-model/": {
-    "link": "/state-space-model/",
+  "/spectral-density/": {
+    "link": "/spectral-density/",
     "count": 10
   },
   "/statistics/Sufficiency/": {
@@ -1001,6 +1017,10 @@
   },
   "/support-vector-machine/": {
     "link": "/support-vector-machine/",
+    "count": 10
+  },
+  "/tags/Causal Inference/": {
+    "link": "/tags/Causal Inference/",
     "count": 10
   },
   "/1-65b6ad/": {
@@ -1015,8 +1035,8 @@
     "link": "/backpropagation/",
     "count": 9
   },
-  "/bootstrap/": {
-    "link": "/bootstrap/",
+  "/bda-2-7cce04/": {
+    "link": "/bda-2-7cce04/",
     "count": 9
   },
   "/confounder-adjustment/": {
@@ -1047,20 +1067,12 @@
     "link": "/kernel3/",
     "count": 9
   },
-  "/kernelpca/": {
-    "link": "/kernelpca/",
-    "count": 9
-  },
   "/linear/": {
     "link": "/linear/",
     "count": 9
   },
   "/mathematics/실해석학13/": {
     "link": "/mathematics/실해석학13/",
-    "count": 9
-  },
-  "/mm-algorithm/": {
-    "link": "/mm-algorithm/",
     "count": 9
   },
   "/page3/": {
@@ -1071,10 +1083,6 @@
     "link": "/randomforest/",
     "count": 9
   },
-  "/realanalysis-metricspaces/": {
-    "link": "/realanalysis-metricspaces/",
-    "count": 9
-  },
   "/recommeder-systems/": {
     "link": "/recommeder-systems/",
     "count": 9
@@ -1083,8 +1091,8 @@
     "link": "/spatial-stat-1/",
     "count": 9
   },
-  "/tags/Causal Inference/": {
-    "link": "/tags/Causal Inference/",
+  "/spectral-analysis-5/": {
+    "link": "/spectral-analysis-5/",
     "count": 9
   },
   "/tags/Deep Learning": {
@@ -1115,8 +1123,8 @@
     "link": "/9-fc1195/",
     "count": 8
   },
-  "/bda-2-7cce04/": {
-    "link": "/bda-2-7cce04/",
+  "/alexnet/": {
+    "link": "/alexnet/",
     "count": 8
   },
   "/causal-inference-6/": {
@@ -1139,6 +1147,10 @@
     "link": "/linear-mixed-effect-model/",
     "count": 8
   },
+  "/machine learning/Bootstrap/": {
+    "link": "/machine learning/Bootstrap/",
+    "count": 8
+  },
   "/mathematics/실해석학11/": {
     "link": "/mathematics/실해석학11/",
     "count": 8
@@ -1149,6 +1161,10 @@
   },
   "/page15/": {
     "link": "/page15/",
+    "count": 8
+  },
+  "/radical-empiricism/": {
+    "link": "/radical-empiricism/",
     "count": 8
   },
   "/rest-api/": {
@@ -1163,8 +1179,20 @@
     "link": "/spatial-stat-2/",
     "count": 8
   },
+  "/tags/Bayesian/": {
+    "link": "/tags/Bayesian/",
+    "count": 8
+  },
   "/tags/Real Analysis": {
     "link": "/tags/Real Analysis",
+    "count": 8
+  },
+  "/transformer/": {
+    "link": "/transformer/",
+    "count": 8
+  },
+  "/variational-inference/": {
+    "link": "/variational-inference/",
     "count": 8
   },
   "/프로그래머스-72413/": {
@@ -1177,10 +1205,6 @@
   },
   "/1.-알고리즘/": {
     "link": "/1.-알고리즘/",
-    "count": 7
-  },
-  "/alexnet/": {
-    "link": "/alexnet/",
     "count": 7
   },
   "/cross-validation/": {
@@ -1227,12 +1251,12 @@
     "link": "/linearreg2/",
     "count": 7
   },
-  "/machine": {
-    "link": "/machine",
+  "/lstm-fcn/": {
+    "link": "/lstm-fcn/",
     "count": 7
   },
-  "/machine learning/Bootstrap/": {
-    "link": "/machine learning/Bootstrap/",
+  "/machine": {
+    "link": "/machine",
     "count": 7
   },
   "/monotone-class-argument/": {
@@ -1251,10 +1275,6 @@
     "link": "/project/따릉이_transform/",
     "count": 7
   },
-  "/radical-empiricism/": {
-    "link": "/radical-empiricism/",
-    "count": 7
-  },
   "/realanalysis-bcp/": {
     "link": "/realanalysis-bcp/",
     "count": 7
@@ -1271,16 +1291,12 @@
     "link": "/simpe-nn-with-tf/",
     "count": 7
   },
+  "/spatial-hierarchical-model/": {
+    "link": "/spatial-hierarchical-model/",
+    "count": 7
+  },
   "/spectral-analysis-2/": {
     "link": "/spectral-analysis-2/",
-    "count": 7
-  },
-  "/spectral-analysis-5/": {
-    "link": "/spectral-analysis-5/",
-    "count": 7
-  },
-  "/tags/Bayesian/": {
-    "link": "/tags/Bayesian/",
     "count": 7
   },
   "/time series/MA_models/": {
@@ -1291,20 +1307,12 @@
     "link": "/transform/",
     "count": 7
   },
-  "/transformer/": {
-    "link": "/transformer/",
-    "count": 7
-  },
   "/tsne-1061cf/": {
     "link": "/tsne-1061cf/",
     "count": 7
   },
   "/vae-1f0e37/": {
     "link": "/vae-1f0e37/",
-    "count": 7
-  },
-  "/variational-inference/": {
-    "link": "/variational-inference/",
     "count": 7
   },
   "/vdr-1a6a2c/": {
@@ -1375,10 +1383,6 @@
     "link": "/lpp-18317e/",
     "count": 6
   },
-  "/lstm-fcn/": {
-    "link": "/lstm-fcn/",
-    "count": 6
-  },
   "/ma-models/": {
     "link": "/ma-models/",
     "count": 6
@@ -1389,10 +1393,6 @@
   },
   "/pymc-25bf7c/": {
     "link": "/pymc-25bf7c/",
-    "count": 6
-  },
-  "/spatial-hierarchical-model/": {
-    "link": "/spatial-hierarchical-model/",
     "count": 6
   },
   "/spectral-analysis-3/": {
@@ -1639,6 +1639,10 @@
     "link": "/linear%20model/lda1/",
     "count": 4
   },
+  "/machine learning/kernel1": {
+    "link": "/machine learning/kernel1",
+    "count": 4
+  },
   "/machine%20learning/Expectation_Propagation/": {
     "link": "/machine%20learning/Expectation_Propagation/",
     "count": 4
@@ -1765,10 +1769,6 @@
   },
   "/machine learning/RandomForest": {
     "link": "/machine learning/RandomForest",
-    "count": 3
-  },
-  "/machine learning/kernel1": {
-    "link": "/machine learning/kernel1",
     "count": 3
   },
   "/machine learning/kernelpca": {
@@ -1987,6 +1987,10 @@
     "link": "/machine learning/Cross_Validation",
     "count": 2
   },
+  "/machine learning/Entropy": {
+    "link": "/machine learning/Entropy",
+    "count": 2
+  },
   "/machine learning/Expectation_Propagation": {
     "link": "/machine learning/Expectation_Propagation",
     "count": 2
@@ -1997,6 +2001,10 @@
   },
   "/machine learning/Support-Vector-Machine": {
     "link": "/machine learning/Support-Vector-Machine",
+    "count": 2
+  },
+  "/machine learning/kernel3": {
+    "link": "/machine learning/kernel3",
     "count": 2
   },
   "/machine%20learning/An_Overview_of_Statistical_Learning/": {
@@ -2907,10 +2915,6 @@
     "link": "/linear%20model/linearreg2/",
     "count": 1
   },
-  "/machine learning/Entropy": {
-    "link": "/machine learning/Entropy",
-    "count": 1
-  },
   "/machine learning/Gaussian_Process": {
     "link": "/machine learning/Gaussian_Process",
     "count": 1
@@ -2955,12 +2959,16 @@
     "link": "/machine learning/Tree",
     "count": 1
   },
+  "/machine learning/boosting": {
+    "link": "/machine learning/boosting",
+    "count": 1
+  },
   "/machine learning/boosting_tree": {
     "link": "/machine learning/boosting_tree",
     "count": 1
   },
-  "/machine learning/kernel3": {
-    "link": "/machine learning/kernel3",
+  "/machine learning/kernel2": {
+    "link": "/machine learning/kernel2",
     "count": 1
   },
   "/machine%20learning/Cross_Validation/": {
